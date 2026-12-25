@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi 👋, I'm a student, aspiring software developer.<br><br>I am passionate about technology and continuously working to improve my skills in programming and problem-solving. <br><br>💻 Skills: HTML, CSS, JavaScript (learning more)  <br>📚 Currently learning: Web development and new technologies  <br<br>🎯 Goal: To become a skilled developer and contribute to meaningful real-world projects  <br><br>I believe in consistency, creativity, and continuous self-improvement.<br><br>Thank you for visiting my profile!
+Hi 👋, I'm a student, aspiring software developer.<br><br>I am passionate about technology and continuously working to improve my skills in programming and problem-solving. <br><br>💻 Skills: HTML, CSS, JavaScript (learning more)  <br>📚 Currently learning: Web development and new technologies  <br><br>🎯 Goal: To become a skilled developer and contribute to meaningful real-world projects  <br><br>I believe in consistency, creativity, and continuous self-improvement.<br><br>Thank you for visiting my profile!
 
 
 ## 🌐 Socials:
