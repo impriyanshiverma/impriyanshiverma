@@ -1,9 +1,9 @@
 # 💫 About Me:
-Hi 👋, I'm a student, aspiring software developer, and published author from India.<br><br>I am passionate about technology and continuously working to improve my skills in programming and problem-solving. Alongside coding, I enjoy writing and have successfully written and published my book,From Ballia To Bharat, which reflects my creativity and dedication.<br><br>💻 Skills: HTML, CSS, JavaScript (learning more)  <br>📚 Currently learning: Web development and new technologies  <br>✍️ Author of: From Ballia To Bharat <br>🎯 Goal: To become a skilled developer and contribute to meaningful real-world projects  <br><br>I believe in consistency, creativity, and continuous self-improvement.<br><br>Thank you for visiting my profile!
+Hi 👋, I'm a student, aspiring software developer.<br><br>I am passionate about technology and continuously working to improve my skills in programming and problem-solving. <br><br>💻 Skills: HTML, CSS, JavaScript (learning more)  <br>📚 Currently learning: Web development and new technologies  <br<br>🎯 Goal: To become a skilled developer and contribute to meaningful real-world projects  <br><br>I believe in consistency, creativity, and continuous self-improvement.<br><br>Thank you for visiting my profile!
 
 
 ## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/imdivyanshuverma) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/Divyanshuauthor) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:founder@univaram.in) 
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:priyanshi@univaram.in) 
 
 # 💻 Tech Stack:
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7)
